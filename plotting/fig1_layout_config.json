@@ -1,0 +1,430 @@
+{
+  "nasa": {
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "zoomX": 0.665,
+    "zoomY": 0.635
+  },
+  "hydro": {
+    "globMul": 1.35,
+    "globAdd": 0.35,
+    "noiseScale": 1,
+    "band1": 2.2,
+    "band2": 8.4,
+    "bandW": 1.2,
+    "swotPts": [
+      {
+        "t": 0.75,
+        "baseQ": 1.3867062411163342,
+        "noise": 0.58
+      },
+      {
+        "t": 1.85,
+        "baseQ": 1.6162905235864613,
+        "noise": -0.52
+      },
+      {
+        "t": 2.95,
+        "baseQ": 1.857305651879143,
+        "noise": 0.62
+      },
+      {
+        "t": 4.1,
+        "baseQ": 2.1179317242510143,
+        "noise": -0.68
+      },
+      {
+        "t": 5.05,
+        "baseQ": 2.774514403520832,
+        "noise": 0.65
+      },
+      {
+        "t": 6.05,
+        "baseQ": 4.3114505373482395,
+        "noise": -0.72
+      },
+      {
+        "t": 7.15,
+        "baseQ": 4.289042741807864,
+        "noise": 0.68
+      },
+      {
+        "t": 8.15,
+        "baseQ": 2.48056171234245,
+        "noise": -0.62
+      },
+      {
+        "t": 9.35,
+        "baseQ": 1.6064532719114766,
+        "noise": 0.58
+      },
+      {
+        "t": 10.65,
+        "baseQ": 1.9149906449644276,
+        "noise": -0.56
+      },
+      {
+        "t": 11.45,
+        "baseQ": 1.3804431522154783,
+        "noise": 0.48
+      }
+    ],
+    "gaugePts": [
+      {
+        "t": 1.25,
+        "q": 1.435177671383009
+      },
+      {
+        "t": 2.75,
+        "q": 1.875475543624752
+      },
+      {
+        "t": 5.15,
+        "q": 2.850137285937315
+      },
+      {
+        "t": 6.65,
+        "q": 4.667967663178785
+      },
+      {
+        "t": 8.95,
+        "q": 1.745629429907227
+      },
+      {
+        "t": 10.45,
+        "q": 1.9233947826994968
+      }
+    ]
+  },
+  "textBoxes": [
+    {
+      "id": "hdr_a",
+      "x": 25,
+      "y": 26,
+      "text": "(a) SWOT KaRIn wide-swath observation",
+      "size": 15.5,
+      "bold": true,
+      "italic": false,
+      "color": "#111827",
+      "align": "start",
+      "box": false
+    },
+    {
+      "id": "hdr_b",
+      "x": 574,
+      "y": 26,
+      "text": "(b) Cross-section geometry & gauge calibration",
+      "size": 15.5,
+      "bold": true,
+      "italic": false,
+      "color": "#111827",
+      "align": "start",
+      "box": false
+    },
+    {
+      "id": "hdr_c",
+      "x": 25,
+      "y": 422,
+      "text": "(c) Bias removal, overpass denoising & flow reconstruction",
+      "size": 15.5,
+      "bold": true,
+      "italic": false,
+      "color": "#111827",
+      "align": "start",
+      "box": false
+    },
+    {
+      "id": "nasa_credit",
+      "x": 25,
+      "y": 388,
+      "text": "Diagram adapted from NASA/JPL-Caltech (public domain)",
+      "size": 10,
+      "bold": false,
+      "italic": true,
+      "color": "#6b7280",
+      "align": "start",
+      "box": false
+    },
+    {
+      "id": "conn_reach",
+      "x": 451,
+      "y": 199,
+      "text": "River reach\n& nodes",
+      "size": 14,
+      "bold": true,
+      "italic": false,
+      "color": "#c2410c",
+      "align": "middle",
+      "box": true,
+      "fill": "#ffffff",
+      "stroke": "#fdba74",
+      "pad": 5
+    },
+    {
+      "id": "swot_obs_list",
+      "x": 443,
+      "y": 133,
+      "text": "SWOT observations:\nWSE H(t), W(t), slope S",
+      "size": 13,
+      "bold": false,
+      "italic": false,
+      "color": "#0c4a6e",
+      "align": "middle",
+      "box": true,
+      "fill": "#f0f9ff",
+      "stroke": "#bae6fd",
+      "pad": 5
+    },
+    {
+      "id": "b_width",
+      "x": 822,
+      "y": 98,
+      "text": "SWOT surface width W(t)",
+      "size": 13,
+      "bold": true,
+      "italic": false,
+      "color": "#0369a1",
+      "align": "middle",
+      "box": false
+    },
+    {
+      "id": "b_ht",
+      "x": 612,
+      "y": 152,
+      "text": "H(t)",
+      "size": 11.8,
+      "bold": false,
+      "italic": true,
+      "color": "#0284c7",
+      "align": "end",
+      "box": false
+    },
+    {
+      "id": "b_h0",
+      "x": 612,
+      "y": 213,
+      "text": "H_0",
+      "size": 11.8,
+      "bold": false,
+      "italic": true,
+      "color": "#1d4ed8",
+      "align": "end",
+      "box": false
+    },
+    {
+      "id": "b_dA",
+      "x": 822,
+      "y": 188,
+      "text": "SWOT-observed area change  δA(H)",
+      "size": 13,
+      "bold": true,
+      "italic": false,
+      "color": "#0c4a6e",
+      "align": "middle",
+      "box": false
+    },
+    {
+      "id": "b_A0",
+      "x": 845,
+      "y": 254,
+      "text": "Unobserved submerged base\nA_0 (d_{eff})",
+      "size": 12.5,
+      "bold": true,
+      "italic": false,
+      "color": "#1e3a8a",
+      "align": "middle",
+      "box": false
+    },
+    {
+      "id": "b_deff",
+      "x": 731,
+      "y": 253,
+      "text": "d_{eff}",
+      "size": 11.8,
+      "bold": false,
+      "italic": true,
+      "color": "#1e40af",
+      "align": "start",
+      "box": false
+    },
+    {
+      "id": "b_gauge",
+      "x": 1054,
+      "y": 62,
+      "text": "In situ gauge",
+      "size": 13.5,
+      "bold": true,
+      "italic": false,
+      "color": "#9a3412",
+      "align": "middle",
+      "box": false
+    },
+    {
+      "id": "b_calib",
+      "x": 1048,
+      "y": 226,
+      "text": "Gauge\ncalibration",
+      "size": 15,
+      "bold": true,
+      "italic": false,
+      "color": "#c2410c",
+      "align": "middle",
+      "box": true,
+      "fill": "#ffffff",
+      "stroke": "#fed7aa",
+      "pad": 4
+    },
+    {
+      "id": "b_eq",
+      "x": 814,
+      "y": 355,
+      "text": "Q_{raw}(t) = κ_c n_0^{-1} [A_0(d_{eff}) + δA(H)]^{5/3} W^{-2/3} S^{1/2}",
+      "size": 15.5,
+      "bold": false,
+      "italic": false,
+      "color": "#111827",
+      "align": "middle",
+      "box": true,
+      "fill": "#fff7ed",
+      "stroke": "#fdba74",
+      "pad": 6
+    },
+    {
+      "id": "c_ylabel",
+      "x": 56,
+      "y": 553,
+      "text": "River discharge Q",
+      "size": 12.5,
+      "bold": false,
+      "italic": false,
+      "color": "#1f2937",
+      "align": "middle",
+      "box": false,
+      "rotate": -90
+    },
+    {
+      "id": "c_xlabel",
+      "x": 381,
+      "y": 710,
+      "text": "Time",
+      "size": 12.5,
+      "bold": false,
+      "italic": false,
+      "color": "#1f2937",
+      "align": "middle",
+      "box": false
+    },
+    {
+      "id": "c_bias",
+      "x": 468,
+      "y": 492,
+      "text": "Scale bias removed\n(calibrated κ_c, d_{eff})",
+      "size": 13.5,
+      "bold": true,
+      "italic": false,
+      "color": "#b45309",
+      "align": "start",
+      "box": true,
+      "fill": "#ffffff",
+      "stroke": "none",
+      "pad": 3
+    },
+    {
+      "id": "c_oof",
+      "x": 528,
+      "y": 667,
+      "text": "Out-of-fold\nvalidation",
+      "size": 10.8,
+      "bold": true,
+      "italic": false,
+      "color": "#166534",
+      "align": "middle",
+      "box": false
+    },
+    {
+      "id": "c_r_hdr",
+      "x": 736,
+      "y": 448,
+      "text": "Mechanism of each stage",
+      "size": 13,
+      "bold": true,
+      "italic": false,
+      "color": "#1e3a5f",
+      "align": "start",
+      "box": false
+    },
+    {
+      "id": "s1_t",
+      "x": 754,
+      "y": 486,
+      "text": "Stage 1  |  Satellite-only hydraulic inputs",
+      "size": 12,
+      "bold": true,
+      "italic": false,
+      "color": "#111827",
+      "align": "start",
+      "box": false
+    },
+    {
+      "id": "s1_b",
+      "x": 754,
+      "y": 508,
+      "text": "Kalman-smoothed multi-year WSE (H_{kal}), reach/node\nwidth W(H), and slope S yield observable area change δA(H).",
+      "size": 10.8,
+      "bold": false,
+      "italic": false,
+      "color": "#374151",
+      "align": "start",
+      "box": false
+    },
+    {
+      "id": "s2_t",
+      "x": 754,
+      "y": 576,
+      "text": "Stage 2  |  Gauge calibration (bias removal)",
+      "size": 12,
+      "bold": true,
+      "italic": false,
+      "color": "#111827",
+      "align": "start",
+      "box": false
+    },
+    {
+      "id": "s2_b",
+      "x": 754,
+      "y": 598,
+      "text": "Fixing n_0 = 0.035 and calibrating (κ_c, d_{eff}) from\nsparse Q_{obs} resolves A_0 and removes global-prior bias.",
+      "size": 10.8,
+      "bold": false,
+      "italic": false,
+      "color": "#374151",
+      "align": "start",
+      "box": false
+    },
+    {
+      "id": "s3_t",
+      "x": 754,
+      "y": 666,
+      "text": "Stage 3  |  RTS denoising & 5-fold verification",
+      "size": 12,
+      "bold": true,
+      "italic": false,
+      "color": "#111827",
+      "align": "start",
+      "box": false
+    },
+    {
+      "id": "s3_b",
+      "x": 754,
+      "y": 688,
+      "text": "Mean-preserving RTS smoothing suppresses single-pass\nscatter; shaded held-out folds verify generalization.",
+      "size": 10.8,
+      "bold": false,
+      "italic": false,
+      "color": "#374151",
+      "align": "start",
+      "box": false
+    }
+  ]
+}
